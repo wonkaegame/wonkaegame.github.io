@@ -222,6 +222,14 @@ body{overscroll-behavior:none}
 #chList .card.eq::before{content:"✔ 출전 중"}
 .card.eq::before{content:"✔ 장착 중";position:absolute;top:.35em;right:.45em;background:#3dff7a;color:#032;font-weight:900;font-size:.8em;padding:.05em .55em;border-radius:1em;box-shadow:0 2px 6px rgba(0,0,0,.5)}
 </style>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#07041a">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="원캐">
+<script>if("serviceWorker" in navigator && /github\.io$/.test(location.hostname)) addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));</script>
 </head>
 <body>
 <div class="stage">
